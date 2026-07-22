@@ -1,0 +1,20 @@
+# Generated data & database (reproducible via `make data`)
+data/*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Generated analysis outputs (reproducible via `make analyze`)
+outputs/*.csv
+outputs/summary.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
